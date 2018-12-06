@@ -2,4 +2,4 @@
 
 [[Enterprise Analysis]]
 
-[[Think Like DaVinci]]
+[[Think Like Leonardo Da Vinci]]
