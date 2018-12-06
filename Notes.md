@@ -1,1 +1,2 @@
-[[One Minute Manager Notes]]
+[[One Minute Manager]]
+[[Enterprise Analysis]]
