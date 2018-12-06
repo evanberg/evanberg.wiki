@@ -1,0 +1,1 @@
+put links to articles/stubs managing ideas for articles
