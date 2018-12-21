@@ -9,3 +9,7 @@ put links to articles/stubs managing ideas for articles
 [[Battleship]]
 
 [[Deep Learning]]
+
+[[why off white, why not blue]]
+
+[[No sticky headers, no sticky footers, no popups, no ads]]
