@@ -7,3 +7,5 @@ put links to articles/stubs managing ideas for articles
 [[Just Do Agile: Why Cargo-cult processes are so attractive, and how to avoid their pitfalls]]
 
 [[Battleship]]
+
+[[Deep Learning]]
