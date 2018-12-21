@@ -5,3 +5,5 @@ put links to articles/stubs managing ideas for articles
 [[Dev Management is Important Too]]
 
 [[Just Do Agile: Why Cargo-cult processes are so attractive, and how to avoid their pitfalls]]
+
+[[Battleship]]
