@@ -8,6 +8,8 @@ put links to articles/stubs managing ideas for articles
 
 [[Simplify, then add lightness: Engineering Applications like Lotus makes cars]]
 
+[[What to do about bikeshedding]]
+
 [[Battleship]]
 
 [[Deep Learning]]
