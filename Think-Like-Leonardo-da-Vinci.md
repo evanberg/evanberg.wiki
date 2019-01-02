@@ -12,3 +12,5 @@ Think->Learn->Work
 [22 styles of thinking?]
 [Hostage Negotioation Teqniques?]
 [cockpit/Bridge Analysis Puerto Rico Ship Sinking]
+
+https://www.gatesnotes.com/About-Bill-Gates/Codescope
