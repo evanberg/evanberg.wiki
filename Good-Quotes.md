@@ -1,3 +1,5 @@
+https://www.proz.com/kudoz/french-to-english/poetry-literature/2763196-l’heure-entre-chien-et-loup.html
+
 There is a French phrase “L’heure entre chien et loup” that translates to - "The Time/Hour between Dog and Wolf". It refers to the time of day - twilight.
 
 I like the layers to the phrase. It captures the idea that in poor and changing light it is difficult to tell a domesticated animal from a possibly dangerous one.
