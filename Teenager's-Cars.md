@@ -1,0 +1,7 @@
+had a conversation with my cowerker the other day about buying a new car.  We got to talking about how long he was going to keep his next car and he said "forever." That got me thinkng about our childern  We each have kids around the same age and I asked what car he would put his daughter in.  He has an older toyota and said he'd put her in that.
+
+Now I got my drivers license in 2004 and was handed the keys to a 1989 Toyota Camry.  Bald tires, 215,000 miles, and 15 yeas old, it MIGHT have had an airbag. Now teenage me was all about the freedom this car would afford me! But I wonder the wisdom of putting me in that car. my father was always financially concsious, and was in the process of driving his minivan into the ground (RIP, that van rocked).
+
+I'm a long ways away from my son driving, but assuming I end up on the same economic trajectory I'm on now, I don't think I'd put him in a 15 y/o car.  After investing tons of energy raising an infant into a teenager, I would minimize risk of harm anywhere possible. The leading cause of death in teenagers is auto accidents.
+
+Perhaps the answer isn't even a newer car.  Insurance rates are high. I'm not the first person to think about this either.  Infact, studies show   I've shopped around and have a ding here and there.  A teenager will be looking at a 
