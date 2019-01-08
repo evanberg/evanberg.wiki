@@ -2,6 +2,8 @@ put links to articles/stubs managing ideas for articles
 
 [[Tipping, Self Checkouts, and Transmission Vectors]]
 
+[[Disposable vs Reusable]]
+
 [[Reduce Friction to Increase Quality]]
 
 [[Dev Management is Important Too]]
