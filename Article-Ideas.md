@@ -4,6 +4,8 @@ put links to articles/stubs managing ideas for articles
 
 [[Disposable vs Reusable]]
 
+[[Nike Principles]]
+
 [[Reduce Friction to Increase Quality]]
 
 [[Dev Management is Important Too]]
