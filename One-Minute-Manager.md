@@ -19,5 +19,5 @@ Simplify and provide incentives for preventative maintenance.
 
 Avoid Clutter
 
-Bowling Analogy, where are the pins.
+Bowling Analogy, where are the pins?  Make sure you're trying to knock down the right things, as well as throwing in the right direction.
 
