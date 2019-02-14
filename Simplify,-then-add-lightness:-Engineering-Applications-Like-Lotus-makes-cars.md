@@ -7,7 +7,9 @@ In a world with increasing complexity in enterprise apps, web design, and pretty
 
 ### Objective Statement:
 Persuasive, Every person SHOULD ________ because of/for [keyword];
-In a recent discussion with our CEO he claimed (I'm paraphrasing) that there is no longer a place for a steady, stable company. That organizational change is the new normal, change or die. He's not the first CEO to think that, and is trying to avoid succumbing to "active inertia"[1]. While admirable, that line of thinking has begun permeating through organizational layers and in 2019, there seems to be no place for steady, stable software. As "Agile" has been cargo-culted to death, agility has been largely lost in many of the things I interface with on a daily basis. If we want to regain our foothold and remain agile, I propose we "simplify, then add lightness."
+
+To regain our foothold and remain agile, I propose we "simplify, then add lightness."
+
 
 Lotus Cars
 Colin Chapman who in the 1950's was a founder of Lotus Cars. Their guiding principle was this: "Simplify, then add lightness." The simpler the car, the less that can go wrong on the racetrack. The physics of racing almost always reward less mass. Lotus enjoyed a period of great success on the track with 7 F1 World Championships, had some hits (Seven, Elan, Elite, Esprit, Elise, Toyota Supra) and misses(early Evora, DeLorean involvement, Sunbeam). But Lotus constantly iterated.
@@ -58,7 +60,7 @@ Links
 
 ____________________________________________________________
 
-[Lead Paragraph]
+In a recent discussion with our CEO he claimed (I'm paraphrasing) that there is no longer a place for a steady, stable company. That organizational change is the new normal, change or die. He's not the first CEO to think that, and is trying to avoid succumbing to "active inertia"[1]. While admirable, that line of thinking has begun permeating through organizational layers and in 2019, there seems to be no place for steady, stable software. As "Agile" has been cargo-culted to death, agility has been largely lost in many of the things I interface with on a daily basis. To regain our foothold and remain agile, I propose we "simplify, then add lightness."
 
 [Relevant Image]
 
