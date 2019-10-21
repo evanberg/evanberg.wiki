@@ -7,10 +7,17 @@ Vegetarian Bean Chili. Made from canned beans and tomatoes with some fresh peppe
 * Black
 
 4 cans of lime and cilantro flavored diced tomatoes
+
 1/3 cup of diced jalapeños
+
 One large orange pepper, deseeded and diced.
+
 one large yellow pepper, deseeded and diced.
+
 One bunch of cilantro, diced
+
 chili powder
+
 cyanne pepper powder
+
 onion
