@@ -6,6 +6,8 @@ Here you'll find a collection of incomplete thoughts, some notes, and a few bits
 
 [[Notes]]
 
+[[Recipes]]
+
 
 
 
