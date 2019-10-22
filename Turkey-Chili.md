@@ -22,13 +22,13 @@ Dice then sautee the onion, add to pot.
 
 In order, add the following to taste:
 
-# Chili Powder
+* Chili Powder
 
-# Cayenne Pepper
+* Cayenne Pepper
 
-# Seasoning salt
+* Seasoning salt
 
-# Himalayan pink salt
+* Himalayan pink salt
 
-# Worchester sauce
+* Worchester sauce
 
