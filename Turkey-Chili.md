@@ -12,23 +12,21 @@ Gather Ingredients:
 * Cayenne Pepper Powder
 * Seasoning Salt
 
-Open 5 cans diced tomatoes and place in pot on med/low heat.
+Open 5 cans diced tomatoes and pour in a large pot, apply med/low heat.
 
 Brown 2lbs of Turkey. Use Avocado/olive oil and add seasoning salt to taste.
 
 Dice green and red peppers, add to pot.
 
-Dice then sautee the onion, add to pot.
+Dice then sautee an onion, add to pot.
 
 In order, add the following to taste:
 
-* Chili Powder
+* Chili Powder for the smoky flavors
 
-* Cayenne Pepper
+* Cayenne Pepper for the spice
 
-* Seasoning salt
+* Seasoning salt for body
 
-* Himalayan pink salt
-
-* Worchester sauce
+* Worchester sauce for richness
 
