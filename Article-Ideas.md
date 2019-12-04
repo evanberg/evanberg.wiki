@@ -26,6 +26,8 @@ put links to articles/stubs managing ideas for articles
 
 [[No sticky headers, no sticky footers, no popups, no ads]]
 
+[[Best Management Book is The Little Blue Truck]]
+
 [[Good Quotes]]
 
 [[Braindump]]
